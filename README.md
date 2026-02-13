@@ -1,9 +1,9 @@
-# will-you-be-my-galentines<3
+# will-you-be-my-galentine<3
 <!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Will You Be My Valentine? 💘</title>
+<title>Will You Be My Galentine? 💘</title>
 <style>
 body {
     margin:0;
@@ -60,7 +60,7 @@ button {
 <body>
 
 <div class="container">
-    <h1 id="question">Will You Be My Valentine? 💘</h1>
+    <h1 id="question">Will You Be My Galentine? 💘</h1>
     <button id="yesBtn">YES ❤️</button>
     <button id="noBtn">NO 💔</button>
 </div>
