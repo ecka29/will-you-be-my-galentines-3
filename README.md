@@ -1,9 +1,8 @@
-# will-you-be-my-galentine<3
 <!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Will You Be My Galentine? 💘</title>
+<title>Will You Be My Galentine? 💖</title>
 <style>
 body {
     margin:0;
@@ -12,7 +11,7 @@ body {
     justify-content:center;
     align-items:center;
     font-family:Arial, sans-serif;
-    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
     overflow:hidden;
 }
 
@@ -23,6 +22,11 @@ body {
 
 h1 {
     font-size:2.5rem;
+}
+
+p {
+    font-size:1.2rem;
+    margin-bottom:20px;
 }
 
 button {
@@ -60,9 +64,10 @@ button {
 <body>
 
 <div class="container">
-    <h1 id="question">Will You Be My Galentine? 💘</h1>
-    <button id="yesBtn">YES ❤️</button>
-    <button id="noBtn">NO 💔</button>
+    <h1 id="question">Will You Be My Galentine? 💖</h1>
+    <p>Partners in crime. Gossip queens. Chaos coordinators. 💅✨</p>
+    <button id="yesBtn">DUH, ALWAYS 💕</button>
+    <button id="noBtn">Umm... No? 😒</button>
 </div>
 
 <script>
@@ -71,21 +76,21 @@ const yesBtn = document.getElementById("yesBtn");
 const question = document.getElementById("question");
 
 noBtn.addEventListener("mouseover", () => {
-    const x = Math.random() * (window.innerWidth - 100);
-    const y = Math.random() * (window.innerHeight - 50);
+    const x = Math.random() * (window.innerWidth - 120);
+    const y = Math.random() * (window.innerHeight - 80);
     noBtn.style.left = x + "px";
     noBtn.style.top = y + "px";
 });
 
 yesBtn.addEventListener("click", () => {
-    question.innerHTML = "YAY!!! 💍💖 You Just Made Me The Happiest Person Alive!";
-    document.body.style.background = "linear-gradient(135deg, #ff4d6d, #c9184a)";
+    question.innerHTML = "YAYYYY BESTIE!!! 💖👯‍♀️✨";
+    document.body.style.background = "linear-gradient(135deg, #ff758c, #ff7eb3)";
     noBtn.style.display = "none";
     yesBtn.style.display = "none";
 
     const celebration = document.createElement("div");
     celebration.className = "celebrate";
-    celebration.innerHTML = "💖💖💖";
+    celebration.innerHTML = "👯‍♀️💖✨💅";
     document.body.appendChild(celebration);
 });
 </script>
